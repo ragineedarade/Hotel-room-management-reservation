@@ -1,0 +1,1014 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Grand Palace Hotel | Luxury Room Reservation</title>
+
+    <!-- Google Font -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Font Awesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <!-- ================= NAVBAR ================= -->
+
+    <header>
+      <nav class="navbar">
+        <div class="logo">
+          <i class="fa-solid fa-hotel"></i>
+
+          <div>
+            <h2>Grand Palace</h2>
+
+            <span>Luxury Hotel & Resort</span>
+          </div>
+        </div>
+
+        <ul>
+          <li><a href="#">Home</a></li>
+
+          <li><a href="#rooms">Rooms</a></li>
+
+          <li><a href="#services">Services</a></li>
+
+          <li><a href="#gallery">Gallery</a></li>
+
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+
+        <button class="bookNow">Book Now</button>
+      </nav>
+
+      <!-- ================= HERO ================= -->
+
+      <section class="hero">
+        <div class="overlay">
+          <h4>★★★★★ Luxury Experience</h4>
+
+          <h1>Welcome To Grand Palace Hotel</h1>
+
+          <p>
+            Discover luxury, comfort and unforgettable hospitality. Book your
+            dream room in just one click.
+          </p>
+
+          <div class="heroButtons">
+            <button class="btnPrimary">Explore Rooms</button>
+
+            <button class="btnSecondary">View Gallery</button>
+          </div>
+        </div>
+      </section>
+    </header>
+
+    <!-- ================= HOTEL STATS ================= -->
+
+    <section class="stats">
+      <div class="statCard">
+        <i class="fa-solid fa-bed"></i>
+
+        <h2>39</h2>
+
+        <p>Luxury Rooms</p>
+      </div>
+
+      <div class="statCard">
+        <i class="fa-solid fa-users"></i>
+
+        <h2>10K+</h2>
+
+        <p>Happy Guests</p>
+      </div>
+
+      <div class="statCard">
+        <i class="fa-solid fa-star"></i>
+
+        <h2>5.0</h2>
+
+        <p>Hotel Rating</p>
+      </div>
+
+      <div class="statCard">
+        <i class="fa-solid fa-location-dot"></i>
+
+        <h2>Indore</h2>
+
+        <p>Premium Location</p>
+      </div>
+    </section>
+
+    <!-- ================= BOOKING SECTION ================= -->
+
+    <section class="bookingSection">
+      <div class="bookingForm">
+        <h2>Book Your Luxury Room</h2>
+
+        <p>Please enter your details before selecting a room.</p>
+
+        <div class="inputGroup">
+          <label> Full Name </label>
+
+          <input type="text" id="customerName" placeholder="Enter Full Name" />
+        </div>
+
+        <div class="inputGroup">
+          <label> Mobile Number </label>
+
+          <input type="tel" id="customerPhone" placeholder="+91 9876543210" />
+        </div>
+
+        <div class="inputGroup">
+          <label> Email Address </label>
+
+          <input
+            type="email"
+            id="customerEmail"
+            placeholder="example@gmail.com"
+          />
+        </div>
+
+        <div class="row">
+          <div class="inputGroup">
+            <label> Check In </label>
+
+            <input type="date" id="checkIn" />
+          </div>
+
+          <div class="inputGroup">
+            <label> Check Out </label>
+
+            <input type="date" id="checkOut" />
+          </div>
+        </div>
+
+        <div class="row">
+          <div class="inputGroup">
+            <label> Guests </label>
+
+            <select id="guestCount">
+              <option>1 Guest</option>
+
+              <option>2 Guests</option>
+
+              <option>3 Guests</option>
+
+              <option>4 Guests</option>
+            </select>
+          </div>
+
+          <div class="inputGroup">
+            <label> Food Package </label>
+
+            <select id="foodPackage">
+              <option value="0">Without Food</option>
+
+              <option value="500">Breakfast (+₹500)</option>
+
+              <option value="900">Breakfast + Dinner (+₹900)</option>
+
+              <option value="1500">All Meals (+₹1500)</option>
+            </select>
+          </div>
+        </div>
+      </div>
+
+      <!-- ================= DASHBOARD ================= -->
+
+      <div class="dashboard">
+        <h2>Hotel Dashboard</h2>
+
+        <div class="dashboardCards">
+          <div class="dash">
+            <h3 id="availableRooms">39</h3>
+
+            <p>Available</p>
+          </div>
+
+          <div class="dash">
+            <h3 id="bookedRooms">0</h3>
+
+            <p>Booked</p>
+          </div>
+
+          <div class="dash">
+            <h3>₹<span id="revenue">0</span></h3>
+
+            <p>Revenue</p>
+          </div>
+        </div>
+
+        <button id="resetBtn">Reset All Bookings</button>
+      </div>
+    </section>
+
+    <!-- ================= SEARCH ================= -->
+
+    <section class="searchBar">
+      <input type="text" id="searchRoom" placeholder="Search Room Number..." />
+
+      <select id="roomType">
+        <option value="all">All Rooms</option>
+
+        <option>Standard</option>
+
+        <option>Deluxe</option>
+
+        <option>Premium</option>
+
+        <option>Suite</option>
+      </select>
+    </section>
+
+    <!-- ================= ROOMS ================= -->
+
+    <section id="rooms">
+      <div class="sectionTitle">
+        <h2>Choose Your Room</h2>
+
+        <p>Select from 39 luxury rooms with premium facilities.</p>
+      </div>
+
+      <div id="roomContainer" class="roomContainer">
+        <!-- JavaScript will generate all 39 rooms here -->
+      </div>
+    </section>
+    ``` ```html
+    <!-- ================= AMENITIES ================= -->
+
+    <section id="services" class="amenities">
+      <div class="sectionTitle">
+        <h2>Luxury Amenities</h2>
+
+        <p>Enjoy world-class facilities during your stay.</p>
+      </div>
+
+      <div class="amenityGrid">
+        <div class="amenityCard">
+          <i class="fa-solid fa-wifi"></i>
+
+          <h3>Free WiFi</h3>
+
+          <p>High-speed internet in every room.</p>
+        </div>
+
+        <div class="amenityCard">
+          <i class="fa-solid fa-utensils"></i>
+
+          <h3>Restaurant</h3>
+
+          <p>Multi-cuisine restaurant with premium chefs.</p>
+        </div>
+
+        <div class="amenityCard">
+          <i class="fa-solid fa-dumbbell"></i>
+
+          <h3>Gym</h3>
+
+          <p>Modern fitness center available 24/7.</p>
+        </div>
+
+        <div class="amenityCard">
+          <i class="fa-solid fa-water-ladder"></i>
+
+          <h3>Swimming Pool</h3>
+
+          <p>Luxury rooftop swimming pool.</p>
+        </div>
+
+        <div class="amenityCard">
+          <i class="fa-solid fa-spa"></i>
+
+          <h3>Spa</h3>
+
+          <p>Relax with premium spa treatments.</p>
+        </div>
+
+        <div class="amenityCard">
+          <i class="fa-solid fa-square-parking"></i>
+
+          <h3>Parking</h3>
+
+          <p>Free secure parking for hotel guests.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= GALLERY ================= -->
+
+    <section id="gallery">
+      <div class="sectionTitle">
+        <h2>Hotel Gallery</h2>
+
+        <p>Experience luxury before your stay.</p>
+      </div>
+
+      <div class="gallery">
+        <img
+          src="https://images.unsplash.com/photo-1566073771259-6a8506099945"
+          alt=""
+        />
+
+        <img
+          src="https://images.unsplash.com/photo-1551882547-ff40c63fe5fa"
+          alt=""
+        />
+
+        <img
+          src="https://images.unsplash.com/photo-1522708323590-d24dbb6b0267"
+          alt=""
+        />
+
+        <img
+          src="https://images.unsplash.com/photo-1445019980597-93fa8acb246c"
+          alt=""
+        />
+
+        <img
+          src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85"
+          alt=""
+        />
+
+        <img
+          src="https://images.unsplash.com/photo-1542314831-068cd1dbfeeb"
+          alt=""
+        />
+      </div>
+    </section>
+
+    <!-- ================= WHY CHOOSE US ================= -->
+
+    <section class="whyChoose">
+      <div class="left">
+        <img
+          src="https://images.unsplash.com/photo-1444201983204-c43cbd584d93"
+          alt="Hotel"
+        />
+      </div>
+
+      <div class="right">
+        <h2>Why Choose Grand Palace?</h2>
+
+        <ul>
+          <li>✔ 5-Star Luxury Rooms</li>
+
+          <li>✔ Best Price Guarantee</li>
+
+          <li>✔ 24×7 Customer Support</li>
+
+          <li>✔ Free Breakfast Available</li>
+
+          <li>✔ Swimming Pool & Spa</li>
+
+          <li>✔ Airport Pickup</li>
+
+          <li>✔ Premium Room Service</li>
+
+          <li>✔ Secure Online Booking</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ================= TESTIMONIALS ================= -->
+
+    <section class="testimonial">
+      <div class="sectionTitle">
+        <h2>Happy Guests</h2>
+      </div>
+
+      <div class="reviewGrid">
+        <div class="review">
+          ⭐⭐⭐⭐⭐
+
+          <p>Amazing experience! Beautiful rooms and great service.</p>
+
+          <h4>Rahul Sharma</h4>
+        </div>
+
+        <div class="review">
+          ⭐⭐⭐⭐⭐
+
+          <p>Excellent hospitality and delicious food.</p>
+
+          <h4>Priya Verma</h4>
+        </div>
+
+        <div class="review">
+          ⭐⭐⭐⭐⭐
+
+          <p>One of the best luxury hotels I have visited.</p>
+
+          <h4>John Smith</h4>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CONTACT ================= -->
+
+    <section id="contact" class="contact">
+      <div>
+        <h2>Contact Us</h2>
+
+        <p>📍 Indore, Madhya Pradesh</p>
+
+        <p>📞 +91 9876543210</p>
+
+        <p>✉ booking@grandpalace.com</p>
+      </div>
+
+      <div>
+        <iframe
+          src="https://maps.google.com/maps?q=Indore&t=&z=13&ie=UTF8&iwloc=&output=embed"
+        >
+        </iframe>
+      </div>
+    </section>
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer class="modern-footer">
+      <div class="footer-top-wave"></div>
+
+      <div class="footer-container">
+        <div class="footer-col brand-col">
+          <div class="footer-logo">
+            <i class="fa-solid fa-hotel"></i>
+            <div>
+              <h2>Grand Palace</h2>
+              <span>Luxury Hotel & Resort</span>
+            </div>
+          </div>
+          <p class="brand-tagline">
+            Experience architectural grandeur, bespoke luxury, and unforgettable
+            hospitality in the heart of Indore.
+          </p>
+
+          <div class="live-status-container">
+            <div class="status-badge" id="hotelStatusBadge">
+              <span class="pulse-dot"></span>
+              <span id="statusText">Checking Desk...</span>
+            </div>
+            <div class="weather-badge" id="hotelWeatherBadge">
+              <i class="fa-solid fa-cloud-sun"></i>
+              <span id="weatherText">Indore: 28°C</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="footer-col links-col">
+          <h3>Quick Links</h3>
+          <ul class="footer-links">
+            <li>
+              <a href="#"><i class="fa-solid fa-chevron-right"></i> Home</a>
+            </li>
+            <li>
+              <a href="#rooms"
+                ><i class="fa-solid fa-chevron-right"></i> Luxury Rooms</a
+              >
+            </li>
+            <li>
+              <a href="#services"
+                ><i class="fa-solid fa-chevron-right"></i> Amenities</a
+              >
+            </li>
+            <li>
+              <a href="#gallery"
+                ><i class="fa-solid fa-chevron-right"></i> Gallery</a
+              >
+            </li>
+            <li>
+              <a href="#contact"
+                ><i class="fa-solid fa-chevron-right"></i> Contact Us</a
+              >
+            </li>
+          </ul>
+        </div>
+
+        <div class="footer-col contact-col">
+          <h3>Get In Touch</h3>
+          <ul class="footer-contact-details">
+            <li>
+              <i class="fa-solid fa-location-dot"></i>
+              <span>AB Road, Vijay Nagar, Indore, MP, India</span>
+            </li>
+            <li>
+              <i class="fa-solid fa-phone"></i>
+              <span>+91 95845311..</span>
+            </li>
+            <li>
+              <i class="fa-solid fa-envelope"></i>
+              <span>booking@grandpalace.com</span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="footer-col newsletter-col">
+          <h3>Newsletter</h3>
+          <p>
+            Subscribe to receive exclusive luxury offers, seasonal packages, and
+            updates.
+          </p>
+          <form
+            class="newsletter-form"
+            id="newsletterForm"
+            onsubmit="handleSubscribe(event)"
+          >
+            <div class="search-input-wrapper">
+              <input
+                type="email"
+                id="newsletterEmail"
+                placeholder="Your Email Address"
+                required
+              />
+              <button type="submit" aria-label="Subscribe">
+                <i class="fa-solid fa-paper-plane"></i>
+              </button>
+            </div>
+            <span class="sub-msg" id="subscribeMessage"></span>
+          </form>
+
+          <div class="social-wrapper">
+            <a href="#" class="social-icon" style="--accent: #3b5998"
+              ><i class="fab fa-facebook-f"></i
+            ></a>
+            <a href="#" class="social-icon" style="--accent: #e1306c"
+              ><i class="fab fa-instagram"></i
+            ></a>
+            <a href="#" class="social-icon" style="--accent: #1da1f2"
+              ><i class="fab fa-twitter"></i
+            ></a>
+            <a href="#" class="social-icon" style="--accent: #0077b5"
+              ><i class="fab fa-linkedin-in"></i
+            ></a>
+          </div>
+        </div>
+      </div>
+
+      <hr class="footer-divider" />
+
+      <div class="footer-bottom">
+        <p class="copyright">
+          © <span id="currentYear"></span> Grand Palace Hotel | All Rights
+          Reserved
+        </p>
+        <div class="footer-bottom-links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms & Conditions</a>
+        </div>
+      </div>
+
+      <style>
+        .modern-footer {
+          background: linear-gradient(135deg, #0f1219 0%, #171d29 100%);
+          color: #b9bfc9;
+          padding: 60px 5% 20px 5%;
+          position: relative;
+          font-family: "Poppins", sans-serif;
+          margin-top: 80px;
+          border-top: 4px solid #ffd700;
+        }
+
+        .footer-container {
+          display: table;
+          width: 100%;
+          table-layout: fixed;
+          border-collapse: separate;
+        }
+
+        .footer-col {
+          display: table-cell;
+          vertical-align: top;
+          padding: 0 20px;
+        }
+
+        .brand-col {
+          width: 32%;
+        }
+        .links-col {
+          width: 18%;
+        }
+        .contact-col {
+          width: 25%;
+        }
+        .newsletter-col {
+          width: 25%;
+        }
+
+        .footer-logo {
+          display: block;
+          margin-bottom: 15px;
+        }
+
+        .footer-logo i {
+          font-size: 38px;
+          color: #ffd700;
+          float: left;
+          margin-right: 12px;
+          text-shadow: 0 0 15px rgba(255, 215, 0, 0.3);
+        }
+
+        .footer-logo h2 {
+          font-size: 24px;
+          color: #ffffff;
+          margin: 0;
+          font-weight: 700;
+          letter-spacing: 0.5px;
+        }
+
+        .footer-logo span {
+          font-size: 11px;
+          color: #ffd700;
+          letter-spacing: 2px;
+          text-transform: uppercase;
+          display: block;
+        }
+
+        .brand-tagline {
+          font-size: 13.5px;
+          line-height: 1.6;
+          margin-top: 15px;
+          clear: both;
+        }
+
+        /* Live Badges System */
+        .live-status-container {
+          margin-top: 20px;
+          display: block;
+        }
+
+        .status-badge,
+        .weather-badge {
+          display: inline-block;
+          background: rgba(255, 255, 255, 0.04);
+          border: 1px solid rgba(255, 255, 255, 0.08);
+          padding: 6px 14px;
+          border-radius: 30px;
+          font-size: 12px;
+          color: #ffffff;
+          margin-right: 10px;
+          margin-bottom: 10px;
+        }
+
+        .pulse-dot {
+          height: 8px;
+          width: 8px;
+          background-color: #28a745;
+          border-radius: 50%;
+          display: inline-block;
+          margin-right: 6px;
+          box-shadow: 0 0 8px #28a745;
+        }
+
+        .status-badge.closed .pulse-dot {
+          background-color: #dc3545;
+          box-shadow: 0 0 8px #dc3545;
+        }
+
+        .weather-badge i {
+          color: #ffd700;
+          margin-right: 5px;
+        }
+
+        /* Standard Column Headings */
+        .footer-col h3 {
+          font-size: 18px;
+          color: #ffffff;
+          margin-bottom: 25px;
+          position: relative;
+          font-weight: 600;
+          padding-bottom: 10px;
+        }
+
+        .footer-col h3::after {
+          content: "";
+          position: absolute;
+          left: 0;
+          bottom: 0;
+          height: 2px;
+          width: 40px;
+          background: #ffd700;
+          border-radius: 2px;
+        }
+
+        /* Links Stack Layout */
+        .footer-links,
+        .footer-contact-details {
+          list-style: none;
+          padding: 0;
+          margin: 0;
+        }
+
+        .footer-links li {
+          margin-bottom: 12px;
+        }
+
+        .footer-links li a {
+          color: #b9bfc9;
+          text-decoration: none;
+          font-size: 14px;
+          transition: all 0.3s ease;
+          display: inline-block;
+        }
+
+        .footer-links li a i {
+          font-size: 10px;
+          margin-right: 6px;
+          transition: transform 0.3s ease;
+        }
+
+        .footer-links li a:hover {
+          color: #ffd700;
+          transform: translateX(5px);
+        }
+
+        /* Contact Details Rows */
+        .footer-contact-details li {
+          margin-bottom: 15px;
+          font-size: 14px;
+          line-height: 1.5;
+        }
+
+        .footer-contact-details li i {
+          color: #ffd700;
+          margin-right: 10px;
+          font-size: 15px;
+          float: left;
+          margin-top: 3px;
+        }
+
+        .footer-contact-details li span {
+          display: block;
+          overflow: hidden;
+        }
+
+        /* Newsletter Panel elements */
+        .newsletter-col p {
+          font-size: 13.5px;
+          line-height: 1.5;
+          margin-bottom: 15px;
+        }
+
+        .search-input-wrapper {
+          position: relative;
+          width: 100%;
+          margin-bottom: 8px;
+        }
+
+        .search-input-wrapper input {
+          width: 100%;
+          padding: 12px 50px 12px 15px;
+          background: rgba(255, 255, 255, 0.05);
+          border: 1px solid rgba(255, 255, 255, 0.1);
+          border-radius: 8px;
+          color: #ffffff;
+          font-size: 13.5px;
+          transition: all 0.3s;
+        }
+
+        .search-input-wrapper input:focus {
+          border-color: #ffd700;
+          background: rgba(255, 255, 255, 0.08);
+          outline: none;
+          box-shadow: 0 0 10px rgba(255, 215, 0, 0.15);
+        }
+
+        .search-input-wrapper button {
+          position: absolute;
+          right: 0;
+          top: 0;
+          height: 100%;
+          width: 46px;
+          background: #ffd700;
+          border: none;
+          border-radius: 0 8px 8px 0;
+          color: #0f1219;
+          cursor: pointer;
+          font-size: 14px;
+        }
+
+        .search-input-wrapper button:hover {
+          background: #ffffff;
+          transform: none;
+        }
+
+        .sub-msg {
+          font-size: 12px;
+          display: block;
+          margin-bottom: 10px;
+        }
+
+        /* Social Icon Grid Row */
+        .social-wrapper {
+          margin-top: 15px;
+        }
+
+        .social-icon {
+          display: inline-block;
+          width: 36px;
+          height: 36px;
+          background: rgba(255, 255, 255, 0.04);
+          border: 1px solid rgba(255, 255, 255, 0.08);
+          border-radius: 50%;
+          color: #ffffff;
+          text-align: center;
+          line-height: 34px;
+          margin-right: 8px;
+          font-size: 14px;
+          transition: all 0.4s;
+          text-decoration: none;
+        }
+
+        .social-icon:hover {
+          background: var(--accent);
+          border-color: var(--accent);
+          color: white;
+          transform: translateY(-4px);
+          box-shadow: 0 5px 15px var(--accent);
+        }
+
+        /* Divider & Sub-Footer base structures */
+        .footer-divider {
+          border: 0;
+          height: 1px;
+          background: linear-gradient(
+            to right,
+            rgba(255, 255, 255, 0) 0%,
+            rgba(255, 255, 255, 0.1) 50%,
+            rgba(255, 255, 255, 0) 100%
+          );
+          margin: 40px 0 20px 0;
+        }
+
+        .footer-bottom {
+          display: flex;
+          justify-content: space-between;
+          align-items: center;
+          font-size: 13px;
+        }
+
+        .footer-bottom-links a {
+          color: #b9bfc9;
+          text-decoration: none;
+          margin-left: 20px;
+          transition: color 0.3s;
+        }
+
+        .footer-bottom-links a:hover {
+          color: #ffd700;
+        }
+
+        /* RESPONSIVE LAYOUT CONVERSION OVERRIDES */
+        @media (max-width: 992px) {
+          .footer-container,
+          .footer-col {
+            display: block;
+            width: 100%;
+            padding: 0;
+          }
+          .footer-col {
+            margin-bottom: 35px;
+          }
+        }
+
+        @media (max-width: 600px) {
+          .footer-bottom {
+            flex-direction: column;
+            text-align: center;
+            gap: 12px;
+          }
+          .footer-bottom-links a {
+            margin: 0 10px;
+          }
+        }
+      </style>
+
+      <script>
+        document.addEventListener("DOMContentLoaded", () => {
+          // 1. Set Automated Dynamic Copyright Year
+          document.getElementById("currentYear").textContent =
+            new Date().getFullYear();
+
+          // 2. Dynamic Desk Operational Hours Rule System (Open 24/7 for Luxury Desk)
+          function updateHotelStatus() {
+            const statusText = document.getElementById("statusText");
+            const badge = document.getElementById("hotelStatusBadge");
+            const currentHour = new Date().getHours();
+
+            // 5-Star Hotel Desks are open 24/7, let's reflect dynamic status
+            statusText.textContent = "Front Desk: Open 24/7";
+            badge.classList.remove("closed");
+          }
+          updateHotelStatus();
+
+          // 3. Dynamic Local Weather Engine Integration via Free Open API
+          function fetchLocalWeather() {
+            const weatherText = document.getElementById("weatherText");
+            // Default Location coordinates set to Indore, India
+            let lat = 22.7196;
+            let lon = 75.8577;
+
+            const updateWeatherUI = (latitude, longitude, cityLabel) => {
+              fetch(
+                `https://api.open-meteo.com/v1/forecast?latitude=${latitude}&longitude=${longitude}&current_weather=true`,
+              )
+                .then((res) => res.json())
+                .then((data) => {
+                  if (data && data.current_weather) {
+                    const temp = Math.round(data.current_weather.temperature);
+                    weatherText.textContent = `${cityLabel}: ${temp}°C`;
+                  }
+                })
+                .catch(() => {
+                  weatherText.textContent = "Indore: 29°C";
+                });
+            };
+
+            // Attempt to request actual device location parameters via browser Geolocation API
+            if (navigator.geolocation) {
+              navigator.geolocation.getCurrentPosition(
+                (position) => {
+                  updateWeatherUI(
+                    position.coords.latitude,
+                    position.coords.longitude,
+                    "Local Weather",
+                  );
+                },
+                () => {
+                  // Fallback default array targets Indore
+                  updateWeatherUI(lat, lon, "Indore");
+                },
+              );
+            } else {
+              updateWeatherUI(lat, lon, "Indore");
+            }
+          }
+          fetchLocalWeather();
+          // Auto-refresh weather information every 15 minutes dynamically
+          setInterval(fetchLocalWeather, 900000);
+        });
+
+        // 4. Interactive Newsletter Feedback System Action Trigger
+        function handleSubscribe(event) {
+          event.preventDefault();
+          const emailInput = document.getElementById("newsletterEmail");
+          const msg = document.getElementById("subscribeMessage");
+
+          if (emailInput.value) {
+            msg.style.color = "#28a745";
+            msg.innerHTML =
+              '<i class="fa-solid fa-circle-check"></i> Welcome! Check your inbox for exclusive rates.';
+            emailInput.value = "";
+
+            setTimeout(() => {
+              msg.innerHTML = "";
+            }, 6000);
+          }
+        }
+      </script>
+    </footer>
+
+    <!-- ================= BOOKING SUCCESS MODAL ================= -->
+
+    <div id="bookingModal" class="modal">
+      <div class="modalContent">
+        <span class="closeModal">&times;</span>
+
+        <h2>🎉 Congratulations!</h2>
+
+        <div id="bookingReceipt"></div>
+
+        <button id="printReceipt">Print Receipt</button>
+      </div>
+    </div>
+
+    <!-- ================= BOOKING HISTORY ================= -->
+
+    <div id="historyDrawer" class="historyDrawer">
+      <div class="historyHeader">
+        <h2>Booking History</h2>
+
+        <button id="closeHistory">✕</button>
+      </div>
+
+      <div id="historyList"></div>
+    </div>
+
+    <button id="historyBtn" class="historyBtn">
+      <i class="fa-solid fa-clock-rotate-left"></i>
+
+      Booking History
+    </button>
+
+    <script src="script.js"></script>
+  </body>
+</html>

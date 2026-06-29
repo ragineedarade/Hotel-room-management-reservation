@@ -1,0 +1,1350 @@
+/* ===========================
+   GOOGLE FONT
+=========================== */
+
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: #eef3f8;
+
+  color: #222;
+
+  overflow-x: hidden;
+}
+
+/* ===========================
+        NAVBAR
+=========================== */
+
+header {
+  width: 100%;
+}
+
+.navbar {
+  position: absolute;
+
+  top: 0;
+
+  left: 0;
+
+  width: 100%;
+
+  display: flex;
+
+  justify-content: space-between;
+
+  align-items: center;
+
+  padding: 25px 90px;
+
+  z-index: 100;
+}
+
+.logo {
+  display: flex;
+
+  align-items: center;
+
+  color: white;
+
+  gap: 15px;
+}
+
+.logo i {
+  font-size: 45px;
+
+  color: #ffd700;
+}
+
+.logo h2 {
+  font-size: 28px;
+}
+
+.logo span {
+  font-size: 13px;
+
+  color: #ddd;
+}
+
+.navbar ul {
+  display: flex;
+
+  list-style: none;
+
+  gap: 35px;
+}
+
+.navbar ul li a {
+  color: white;
+
+  text-decoration: none;
+
+  font-size: 16px;
+
+  transition: 0.4s;
+}
+
+.navbar ul li a:hover {
+  color: #ffd700;
+}
+
+.bookNow {
+  padding: 14px 28px;
+
+  border: none;
+
+  border-radius: 40px;
+
+  background: #ffd700;
+
+  color: black;
+
+  font-weight: 700;
+
+  cursor: pointer;
+
+  transition: 0.3s;
+}
+
+.bookNow:hover {
+  transform: translateY(-4px);
+
+  background: white;
+}
+
+/* ===========================
+        HERO
+=========================== */
+
+.hero {
+  height: 100vh;
+
+  background:
+    linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.55)),
+    url("https://images.unsplash.com/photo-1566073771259-6a8506099945");
+
+  background-size: cover;
+
+  background-position: center;
+
+  display: flex;
+
+  justify-content: center;
+
+  align-items: center;
+
+  text-align: center;
+}
+
+.overlay {
+  color: white;
+
+  max-width: 900px;
+}
+
+.overlay h4 {
+  color: #ffd700;
+
+  font-size: 24px;
+
+  margin-bottom: 15px;
+}
+
+.overlay h1 {
+  font-size: 72px;
+
+  line-height: 80px;
+
+  margin-bottom: 25px;
+}
+
+.overlay p {
+  font-size: 20px;
+
+  color: #ddd;
+
+  margin-bottom: 35px;
+}
+
+.heroButtons {
+  display: flex;
+
+  justify-content: center;
+
+  gap: 25px;
+}
+
+.btnPrimary {
+  padding: 16px 35px;
+
+  border: none;
+
+  border-radius: 40px;
+
+  background: #ffd700;
+
+  color: black;
+
+  font-size: 16px;
+
+  font-weight: bold;
+
+  cursor: pointer;
+
+  transition: 0.4s;
+}
+
+.btnPrimary:hover {
+  transform: translateY(-6px);
+}
+
+.btnSecondary {
+  padding: 16px 35px;
+
+  border: 2px solid white;
+
+  color: white;
+
+  background: none;
+
+  border-radius: 40px;
+
+  cursor: pointer;
+
+  transition: 0.4s;
+}
+
+.btnSecondary:hover {
+  background: white;
+
+  color: black;
+}
+
+/* ===========================
+        STATS
+=========================== */
+
+.stats {
+  width: 90%;
+
+  margin: auto;
+
+  margin-top: -70px;
+
+  display: grid;
+
+  grid-template-columns: repeat(4, 1fr);
+
+  gap: 25px;
+}
+
+.statCard {
+  background: white;
+
+  border-radius: 20px;
+
+  padding: 35px;
+
+  text-align: center;
+
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.12);
+
+  transition: 0.4s;
+}
+
+.statCard:hover {
+  transform: translateY(-10px);
+}
+
+.statCard i {
+  font-size: 45px;
+
+  color: #ffd700;
+
+  margin-bottom: 15px;
+}
+
+.statCard h2 {
+  font-size: 40px;
+}
+
+.statCard p {
+  color: #777;
+}
+
+/* ===========================
+     BOOKING SECTION
+=========================== */
+
+.bookingSection {
+  width: 90%;
+
+  margin: 80px auto;
+
+  display: grid;
+
+  grid-template-columns: 2fr 1fr;
+
+  gap: 35px;
+}
+
+.bookingForm {
+  background: white;
+
+  padding: 35px;
+
+  border-radius: 20px;
+
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+.bookingForm h2 {
+  margin-bottom: 10px;
+}
+
+.bookingForm p {
+  color: #666;
+
+  margin-bottom: 30px;
+}
+
+.inputGroup {
+  margin-bottom: 20px;
+}
+
+.inputGroup label {
+  display: block;
+
+  margin-bottom: 8px;
+
+  font-weight: 600;
+}
+
+.inputGroup input,
+.inputGroup select {
+  width: 100%;
+
+  padding: 16px;
+
+  border-radius: 12px;
+
+  border: 1px solid #ddd;
+
+  font-size: 15px;
+}
+
+.row {
+  display: grid;
+
+  grid-template-columns: 1fr 1fr;
+
+  gap: 20px;
+}
+
+/* ===========================
+      DASHBOARD
+=========================== */
+
+.dashboard {
+  background: #111;
+
+  color: white;
+
+  padding: 30px;
+
+  border-radius: 20px;
+}
+
+.dashboard h2 {
+  margin-bottom: 25px;
+}
+
+.dashboardCards {
+  display: grid;
+
+  gap: 18px;
+}
+
+.dash {
+  background: #222;
+
+  padding: 20px;
+
+  border-radius: 15px;
+
+  text-align: center;
+}
+
+.dash h3 {
+  font-size: 34px;
+
+  color: #ffd700;
+}
+
+#resetBtn {
+  width: 100%;
+
+  margin-top: 25px;
+
+  padding: 15px;
+
+  border: none;
+
+  border-radius: 10px;
+
+  background: #ffd700;
+
+  font-weight: bold;
+
+  cursor: pointer;
+}
+
+/* ===========================
+       SEARCH BAR
+=========================== */
+
+.searchBar {
+  width: 90%;
+
+  margin: 40px auto;
+
+  display: flex;
+
+  gap: 20px;
+}
+
+.searchBar input,
+.searchBar select {
+  flex: 1;
+
+  padding: 16px;
+
+  border-radius: 10px;
+
+  border: 1px solid #ddd;
+
+  font-size: 15px;
+}
+
+.sectionTitle {
+  text-align: center;
+
+  margin: 70px 0 40px;
+}
+
+.sectionTitle h2 {
+  font-size: 42px;
+
+  color: #222;
+
+  margin-bottom: 10px;
+}
+
+.sectionTitle p {
+  color: #777;
+
+  font-size: 18px;
+}
+
+/* ==========================================
+             ROOM SECTION
+========================================== */
+
+#rooms {
+  width: 90%;
+
+  margin: auto;
+
+  padding-bottom: 80px;
+}
+
+.roomContainer {
+  display: grid;
+
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+
+  gap: 30px;
+}
+
+.roomCard {
+  background: #fff;
+
+  border-radius: 20px;
+
+  overflow: hidden;
+
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12);
+
+  transition: 0.4s;
+}
+
+.roomCard:hover {
+  transform: translateY(-10px);
+}
+
+.roomImage {
+  height: 220px;
+
+  overflow: hidden;
+}
+
+.roomImage img {
+  width: 100%;
+
+  height: 100%;
+
+  object-fit: cover;
+
+  transition: 0.5s;
+}
+
+.roomCard:hover img {
+  transform: scale(1.1);
+}
+
+.roomContent {
+  padding: 22px;
+}
+
+.roomContent h3 {
+  font-size: 26px;
+
+  margin-bottom: 10px;
+}
+
+.roomType {
+  display: inline-block;
+
+  padding: 6px 18px;
+
+  background: #ffd700;
+
+  color: black;
+
+  border-radius: 30px;
+
+  font-size: 14px;
+
+  margin-bottom: 15px;
+}
+
+.roomInfo {
+  display: grid;
+
+  grid-template-columns: repeat(2, 1fr);
+
+  gap: 10px;
+
+  margin: 18px 0;
+}
+
+.roomInfo div {
+  background: #f8f8f8;
+
+  padding: 10px;
+
+  border-radius: 10px;
+
+  text-align: center;
+
+  font-size: 14px;
+}
+
+.roomPrice {
+  font-size: 30px;
+
+  font-weight: bold;
+
+  color: #c79b00;
+
+  margin: 20px 0;
+}
+
+.roomPrice span {
+  font-size: 16px;
+
+  color: #777;
+}
+
+.roomStatus {
+  margin-bottom: 20px;
+
+  font-weight: 600;
+}
+
+.available {
+  color: #18b718;
+}
+
+.booked {
+  color: red;
+}
+
+.bookBtn {
+  width: 100%;
+
+  padding: 15px;
+
+  background: #111;
+
+  color: white;
+
+  border: none;
+
+  border-radius: 10px;
+
+  cursor: pointer;
+
+  font-size: 16px;
+
+  transition: 0.3s;
+}
+
+.bookBtn:hover {
+  background: #ffd700;
+
+  color: black;
+}
+
+.bookBtn:disabled {
+  background: #ccc;
+
+  cursor: not-allowed;
+}
+
+/* ==========================================
+          AMENITIES
+========================================== */
+
+.amenities {
+  width: 90%;
+
+  margin: auto;
+
+  padding: 80px 0;
+}
+
+.amenityGrid {
+  display: grid;
+
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+
+  gap: 25px;
+}
+
+.amenityCard {
+  background: white;
+
+  border-radius: 18px;
+
+  padding: 35px;
+
+  text-align: center;
+
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+
+  transition: 0.4s;
+}
+
+.amenityCard:hover {
+  transform: translateY(-8px);
+}
+
+.amenityCard i {
+  font-size: 45px;
+
+  color: #ffd700;
+
+  margin-bottom: 20px;
+}
+
+.amenityCard h3 {
+  margin-bottom: 15px;
+}
+
+/* ==========================================
+            GALLERY
+========================================== */
+
+#gallery {
+  width: 90%;
+
+  margin: auto;
+
+  padding: 70px 0;
+}
+
+.gallery {
+  display: grid;
+
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+
+  gap: 20px;
+}
+
+.gallery img {
+  width: 100%;
+
+  height: 260px;
+
+  object-fit: cover;
+
+  border-radius: 20px;
+
+  transition: 0.4s;
+
+  cursor: pointer;
+}
+
+.gallery img:hover {
+  transform: scale(1.05);
+}
+
+/* ==========================================
+          WHY CHOOSE US
+========================================== */
+
+.whyChoose {
+  width: 90%;
+
+  margin: 80px auto;
+
+  display: grid;
+
+  grid-template-columns: 1fr 1fr;
+
+  gap: 50px;
+
+  align-items: center;
+}
+
+.left img {
+  width: 100%;
+
+  border-radius: 25px;
+}
+
+.right h2 {
+  font-size: 40px;
+
+  margin-bottom: 25px;
+}
+
+.right ul {
+  list-style: none;
+}
+
+.right ul li {
+  padding: 12px 0;
+
+  font-size: 18px;
+}
+
+/* ==========================================
+          TESTIMONIALS
+========================================== */
+
+.testimonial {
+  width: 90%;
+
+  margin: auto;
+
+  padding: 80px 0;
+}
+
+.reviewGrid {
+  display: grid;
+
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+
+  gap: 25px;
+}
+
+.review {
+  background: white;
+
+  padding: 35px;
+
+  border-radius: 18px;
+
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+.review p {
+  margin: 20px 0;
+
+  color: #555;
+}
+
+.review h4 {
+  color: #c79b00;
+}
+
+/* ==========================================
+             CONTACT
+========================================== */
+
+.contact {
+  width: 90%;
+
+  margin: auto;
+
+  display: grid;
+
+  grid-template-columns: 1fr 1fr;
+
+  gap: 40px;
+
+  padding: 80px 0;
+}
+
+.contact iframe {
+  width: 100%;
+
+  height: 350px;
+
+  border: none;
+
+  border-radius: 20px;
+}
+
+.contact h2 {
+  margin-bottom: 20px;
+}
+
+.contact p {
+  margin-bottom: 18px;
+
+  font-size: 18px;
+}
+
+/* ==========================================
+              FOOTER
+========================================== */
+
+footer {
+  background: #111;
+
+  color: white;
+
+  margin-top: 60px;
+}
+
+.footerContainer {
+  width: 90%;
+
+  margin: auto;
+
+  display: grid;
+
+  grid-template-columns: repeat(3, 1fr);
+
+  gap: 40px;
+
+  padding: 70px 0;
+}
+
+.footerContainer h3 {
+  margin-bottom: 20px;
+}
+
+.footerContainer a {
+  display: block;
+
+  color: #ddd;
+
+  margin-bottom: 10px;
+
+  text-decoration: none;
+}
+
+.footerContainer a:hover {
+  color: #ffd700;
+}
+
+.social {
+  display: flex;
+
+  gap: 20px;
+
+  font-size: 28px;
+}
+
+.social i {
+  cursor: pointer;
+
+  transition: 0.3s;
+}
+
+.social i:hover {
+  color: #ffd700;
+
+  transform: translateY(-5px);
+}
+
+footer hr {
+  border-color: #333;
+}
+
+.copyright {
+  text-align: center;
+
+  padding: 20px;
+
+  color: #aaa;
+}
+
+.modal {
+  position: fixed;
+
+  inset: 0;
+
+  background: rgba(0, 0, 0, 0.75);
+
+  display: flex;
+
+  justify-content: center;
+
+  align-items: center;
+
+  visibility: hidden;
+
+  opacity: 0;
+
+  transition: 0.35s;
+
+  z-index: 999;
+}
+
+.modal.active {
+  visibility: visible;
+
+  opacity: 1;
+}
+
+.modalContent {
+  width: 650px;
+
+  max-width: 95%;
+
+  background: white;
+
+  border-radius: 20px;
+
+  padding: 35px;
+
+  animation: popup 0.45s ease;
+
+  position: relative;
+}
+
+@keyframes popup {
+  from {
+    transform: scale(0.6);
+
+    opacity: 0;
+  }
+
+  to {
+    transform: scale(1);
+
+    opacity: 1;
+  }
+}
+
+.closeModal {
+  position: absolute;
+
+  right: 20px;
+
+  top: 15px;
+
+  font-size: 30px;
+
+  cursor: pointer;
+}
+
+.closeModal:hover {
+  color: red;
+}
+
+#bookingReceipt {
+  margin-top: 20px;
+
+  line-height: 32px;
+
+  font-size: 17px;
+}
+
+#printReceipt {
+  margin-top: 25px;
+
+  width: 100%;
+
+  padding: 15px;
+
+  background: #ffd700;
+
+  color: black;
+
+  border: none;
+
+  border-radius: 10px;
+
+  font-weight: 700;
+
+  cursor: pointer;
+}
+
+/* ===================================================
+          BOOKING HISTORY
+=================================================== */
+
+.historyDrawer {
+  position: fixed;
+
+  right: -430px;
+
+  top: 0;
+
+  width: 430px;
+
+  height: 100vh;
+
+  background: white;
+
+  box-shadow: -5px 0 20px rgba(0, 0, 0, 0.2);
+
+  transition: 0.45s;
+
+  overflow: auto;
+
+  z-index: 999;
+}
+
+.historyDrawer.active {
+  right: 0;
+}
+
+.historyHeader {
+  display: flex;
+
+  justify-content: space-between;
+
+  align-items: center;
+
+  padding: 20px;
+
+  background: #111;
+
+  color: white;
+}
+
+.historyHeader button {
+  background: red;
+
+  color: white;
+
+  border: none;
+
+  width: 40px;
+
+  height: 40px;
+
+  border-radius: 50%;
+
+  cursor: pointer;
+}
+
+#historyList {
+  padding: 20px;
+}
+
+.historyCard {
+  border: 1px solid #eee;
+
+  padding: 18px;
+
+  border-radius: 15px;
+
+  margin-bottom: 18px;
+
+  background: #fafafa;
+}
+
+.historyCard h3 {
+  color: #c79b00;
+
+  margin-bottom: 10px;
+}
+
+.historyCard p {
+  margin: 8px 0;
+}
+
+.historyBtn {
+  position: fixed;
+
+  right: 25px;
+
+  bottom: 25px;
+
+  background: #ffd700;
+
+  color: black;
+
+  border: none;
+
+  padding: 18px 28px;
+
+  border-radius: 40px;
+
+  font-size: 16px;
+
+  font-weight: bold;
+
+  cursor: pointer;
+
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.2);
+
+  transition: 0.3s;
+
+  z-index: 999;
+}
+
+.historyBtn:hover {
+  transform: translateY(-6px);
+}
+
+/* ===================================================
+            SCROLLBAR
+=================================================== */
+
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #ffd700;
+
+  border-radius: 20px;
+}
+
+::-webkit-scrollbar-track {
+  background: #eee;
+}
+
+/* ===================================================
+            ANIMATIONS
+=================================================== */
+
+.fadeUp {
+  animation: fadeUp 0.8s ease forwards;
+}
+
+@keyframes fadeUp {
+  from {
+    transform: translateY(60px);
+
+    opacity: 0;
+  }
+
+  to {
+    transform: translateY(0);
+
+    opacity: 1;
+  }
+}
+
+.zoom {
+  animation: zoom 0.6s;
+}
+
+@keyframes zoom {
+  from {
+    transform: scale(0.8);
+  }
+
+  to {
+    transform: scale(1);
+  }
+}
+
+.glow {
+  transition: 0.35s;
+}
+
+.glow:hover {
+  box-shadow: 0 15px 35px rgba(255, 215, 0, 0.45);
+}
+
+/* ===================================================
+           RESPONSIVE
+=================================================== */
+
+@media (max-width: 1100px) {
+  .navbar {
+    padding: 20px 30px;
+  }
+
+  .overlay h1 {
+    font-size: 55px;
+
+    line-height: 65px;
+  }
+
+  .bookingSection {
+    grid-template-columns: 1fr;
+  }
+
+  .dashboard {
+    margin-top: 30px;
+  }
+
+  .footerContainer {
+    grid-template-columns: 1fr;
+
+    text-align: center;
+  }
+
+  .contact {
+    grid-template-columns: 1fr;
+  }
+
+  .whyChoose {
+    grid-template-columns: 1fr;
+  }
+
+  .stats {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+
+    gap: 20px;
+  }
+
+  .navbar ul {
+    flex-wrap: wrap;
+
+    justify-content: center;
+  }
+
+  .overlay h1 {
+    font-size: 42px;
+
+    line-height: 52px;
+  }
+
+  .overlay p {
+    font-size: 16px;
+  }
+
+  .heroButtons {
+    flex-direction: column;
+  }
+
+  .row {
+    grid-template-columns: 1fr;
+  }
+
+  .searchBar {
+    flex-direction: column;
+  }
+
+  .stats {
+    grid-template-columns: 1fr;
+  }
+
+  .roomContainer {
+    grid-template-columns: 1fr;
+  }
+
+  .gallery {
+    grid-template-columns: 1fr;
+  }
+
+  .reviewGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .historyDrawer {
+    width: 100%;
+  }
+
+  .historyBtn {
+    right: 15px;
+
+    left: 15px;
+  }
+}
+
+@media (max-width: 500px) {
+  .overlay h1 {
+    font-size: 34px;
+
+    line-height: 45px;
+  }
+
+  .logo h2 {
+    font-size: 20px;
+  }
+
+  .sectionTitle h2 {
+    font-size: 30px;
+  }
+
+  .bookingForm {
+    padding: 20px;
+  }
+
+  .dashboard {
+    padding: 20px;
+  }
+
+  .modalContent {
+    padding: 20px;
+  }
+}
+
+/* ===================================================
+           EXTRA HOVER EFFECTS
+=================================================== */
+
+button {
+  transition: 0.35s;
+}
+
+button:hover {
+  transform: translateY(-4px);
+}
+
+input:focus,
+select:focus {
+  border: 2px solid #ffd700;
+
+  outline: none;
+
+  box-shadow: 0 0 10px rgba(255, 215, 0, 0.3);
+}
+
+.roomCard.booked {
+  opacity: 0.8;
+
+  border: 3px solid red;
+}
+
+.roomCard.available {
+  border: 3px solid #28a745;
+}
